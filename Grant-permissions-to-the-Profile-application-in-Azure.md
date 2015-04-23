@@ -3,6 +3,6 @@ select the **Active Directory** tab and an Office 365 tenant.
 2. Select the **Applications** tab and click the application that you want to configure.
 3. In the **permissions to other applications** section, add the following permission:
    * Add the **Office 365 unified API (preview)** application (1), and select the **Read all user's basic profiles** permission (2).
-   ![Unified endpoint application permissions](https://github.com/OfficeDev/O365-Android-Profile/blob/master/readme-images/O365-Android-Profile-Permissions.png)
+   ![Unified API application permissions](https://github.com/OfficeDev/O365-Android-Profile/blob/master/readme-images/O365-Android-Profile-Permissions.png)
     * Note that the **Windows Azure Active Directory -> Enable sign-on and read users' profiles** is added by default. Leave that permission enabled.
 4. Save the changes.
